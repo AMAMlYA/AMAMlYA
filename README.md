@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-‎ ‎ ‎ ‎ic: @burgerwrld ( x ) or @pulpdjuice ( insta )
+‎ ‎ ‎ ‎what to put here :/
 </p>
 <p align="center">
 ‎ ‎ ‎ 
